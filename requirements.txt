@@ -1,0 +1,6 @@
+pymongo[srv]
+google-genai
+pypdf
+python-dotenv
+fastapi
+uvicorn
